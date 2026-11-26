@@ -100,7 +100,7 @@ Vector seamless patterns for apparel and other surfaces.
   <div class="gallery-item"><img src="/assets/images/Portfolio/Seamless%20Design/day_of_the_dead_pattern.png" alt="Day of the dead hand pattern"></div>
   <div class="gallery-item"><img src="/assets/images/Portfolio/Seamless%20Design/background_drako.jpg" alt="Background Drako"></div>
   <div class="gallery-item"><img src="/assets/images/Portfolio/Seamless%20Design/pinguins.png" alt="Pinguins"></div>
-  <div class="gallery-item"><img src="/assets/images/Portfolio/Seamless%20Design/ice.jpg" alt="Ice Cream"></div>
+  <div class="gallery-item"><img src="/assets/images/Portfolio/Seamless%20Design/ice_cream.png" alt="Ice Cream"></div>
 </div>
 <br>
 
