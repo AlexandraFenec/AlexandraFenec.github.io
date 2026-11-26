@@ -127,7 +127,7 @@ Cover and interior illustrations for children’s books.
 </div>
 
 <div class="gallery" style="column-count: 1;">
-  <div class="gallery-item"><img src="/assets/images/Portfolio/Book%20Illustrations/bottom_line_bg_line_2.PNG" alt="Bottom"></div>
+  <div class="gallery-item"><img src="/assets/images/Portfolio/Book%20Illustrations/bottom_line_bg_line_3.PNG" alt="Bottom"></div>
 </div>
 
 <div class="gallery">
